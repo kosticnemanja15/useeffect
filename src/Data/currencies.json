@@ -1,0 +1,33 @@
+[
+  {
+    "id":1,
+    "currency":"EUR",
+    "rate":117.2
+    
+  },
+    {
+    "id":2,
+    "currency":"USD",
+    "rate":110.5
+    
+  },
+    {
+    "id":3,
+    "currency":"GBP",
+    "rate":132.6
+    
+  },
+    {
+    "id":4,
+    "currency":"RUB",
+    "rate":89.2
+    
+  },
+    {
+    "id":5,
+    "currency":"FOR",
+    "rate":33.1
+    
+  }
+
+]
